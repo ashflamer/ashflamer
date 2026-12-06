@@ -1,56 +1,81 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ash</h1>
+<h1 align="center">Hey, I'm ashflamer 👋</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A small curious student exploring ideas.</em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ashflamer"><img src="https://www.gitskins.com/api/section/stats?username=ashflamer&theme=github-dark&mode=dark" alt="ashflamer's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=ashflamer&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ashflamer's GitHub Streak" width="49%" />
+  <em>I build developer tools — the small, sharp kind that fix one annoying thing properly.</em>
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=ashflamer&theme=github-dark&mode=dark" alt="Top Languages" />
+  <a href="https://github.com/ashflamer?tab=repositories">
+    <img src="https://img.shields.io/badge/-Projects-0d1117?style=flat-square&logo=github&logoColor=white" alt="Projects">
+  </a>
+  <!-- Add your links back by replacing the two placeholders and deleting these comment markers:
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  -->
 </p>
+
+---
+
+### 🔭 What I'm building
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[pyvulncheck](https://github.com/ashflamer/pyvulncheck)** | Reachability-based CVE triage. Not *"is a vulnerable version installed?"* but *"does a call path exist from my code to the vulnerable function?"* PyPI advisories ship no symbol data, so it reconstructs it from each advisory's fix commit. | Python · zero dependencies |
+| **[loglens](https://github.com/ashflamer/loglens)** | Drop in a log file, get answers. Auto-detects the format, collapses 4,000 lines into 12 patterns, flags the window where things broke. | FastAPI · React · TypeScript |
+| **[resilient-fetch](https://github.com/ashflamer/resilient-fetch)** | Retries, timeouts, circuit breaking and request coalescing for `fetch`. 5.8 kB gzipped, zero dependencies. | TypeScript |
+| **[gitpulse](https://github.com/ashflamer/gitpulse)** | Finds the risky parts of any git repo — bus factor, churn hotspots, knowledge silos — from `git log` alone. | Python |
+| **[envguard](https://github.com/ashflamer/envguard)** | Catches `.env` drift and hardcoded secrets before they ship. CI-friendly exit codes. | Python |
+| **[algoviz](https://github.com/ashflamer/algoviz)** | Watch A\*, Dijkstra and friends think. One HTML file, no build step. **[Live demo →](https://ashflamer.github.io/algoviz/)** | JavaScript · Canvas |
+
+---
+
+### 🛠️ Tools I reach for
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+### 📊 By the numbers
+
+- **476 passing tests** across six projects — 195 of them in `pyvulncheck` alone
+- **5 of 6** ship with zero runtime dependencies
+- Every repo has CI, a license, and a README that explains *why*, not just *what*
+
+<!-- Prefer the GitHub stats cards? Delete the three bullets above and
+     uncomment this block. Note they render "Total Stars: 0" on a young
+     account, and the public instance is often rate-limited.
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=ashflamer&theme=github-dark&mode=dark" alt="Ash's GitHub Trophies" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ashflamer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashflamer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&langs_count=8" alt="Top languages">
 </p>
+-->
+
+---
+
+### 💭 How I work
+
+- **Zero dependencies where it's reasonable.** Five of the six projects above ship with none. Fewer moving parts, no supply-chain surprises, and you actually have to understand the problem.
+- **Tests on the parts that break.** Not coverage theatre — timestamp edge cases, invalid UTF-8, statistical corner cases, the 404-that-shouldn't-open-a-circuit.
+- **Check the premise before building.** pyvulncheck exists because I confirmed, against the
+  live OSV API, that PyPI advisories return an empty `ecosystem_specific` while Go's return a
+  full symbol list. There's a test asserting that gap; if it ever closes, the suite goes red.
+- **READMEs that explain the *why*.** If a design decision was non-obvious, it's written down. Future me is a stranger.
+
+---
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ashflamer&theme=github-dark&mode=dark" alt="ashflamer's Activity Graph" />
+  <em>Open to interesting problems — especially in developer tooling, infrastructure and backend systems.</em>
 </p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=ashflamer&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ashflamer&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=ashflamer&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
